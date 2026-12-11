@@ -11,6 +11,7 @@
 This project presents an AI-powered image classification system capable of distinguishing between **Birds** and **Drones** from aerial images using Deep Learning techniques.
 
 The project compares the performance of a **Custom Convolutional Neural Network (CNN)** with a **Transfer Learning (MobileNetV2)** model. The best-performing model is deployed using **Streamlit**, allowing users to upload an image and receive an instant prediction with confidence scores.
+👉🏻 App Link : https://aerial-object-classification-detection-cnn.streamlit.app/
 
 ---
 
